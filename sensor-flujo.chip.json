@@ -1,0 +1,5 @@
+{
+  "name": "Sensor de caudal virtual",
+  "author": "Manu",
+  "pins": ["OUT"]
+}
